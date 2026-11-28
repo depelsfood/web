@@ -58,6 +58,27 @@ export default function Home() {
 
       <FoodMomentSlider />
 
+      {/* New product spotlight */}
+      <section className="overflow-hidden bg-[var(--green-dark)] py-16 text-white sm:py-24">
+        <div className="container">
+          <div className="grid items-center gap-10 overflow-hidden rounded-[30px] border border-white/10 bg-white/[0.06] p-6 sm:p-10 lg:grid-cols-[1fr_1.05fr] lg:p-14">
+            <div className="order-2 lg:order-1">
+              <span className="inline-flex rounded-full bg-[var(--gold)] px-4 py-2 text-xs font-extrabold uppercase tracking-[.2em] text-white">Just added · New product</span>
+              <p className="mt-6 text-sm font-bold uppercase tracking-[.18em] text-white/60">Meet your new pantry addition</p>
+              <h2 className="mt-3 font-[Montserrat] text-5xl font-extrabold tracking-tight sm:text-6xl">TOM BROWN<span className="text-[var(--gold)]">.</span></h2>
+              <p className="mt-5 max-w-lg text-base leading-7 text-white/75">A new addition to the Depel’s Food Enterprise product range. Explore the pack options and choose the size that works for you.</p>
+              <div className="mt-7 grid max-w-lg grid-cols-2 gap-3">
+                {[[ "250g", "₦2,000" ],[ "500g", "₦4,000" ],[ "1kg", "₦8,000" ],[ "2kg", "₦15,500" ]].map(([size, price]) => <div key={size} className="rounded-2xl border border-white/15 bg-black/10 px-4 py-3"><p className="text-xs font-semibold text-white/55">{size}</p><p className="mt-1 text-lg font-extrabold text-[var(--gold)]">{price}</p></div>)}
+              </div>
+              <a href="/products/tom-brown" className="mt-8 inline-flex rounded-full bg-[var(--gold)] px-7 py-4 text-sm font-extrabold text-white shadow-lg transition hover:brightness-110">Explore TOM BROWN <span className="ml-3 text-lg">→</span></a>
+            </div>
+            <div className="order-1 flex items-center justify-center rounded-[24px] bg-white p-4 sm:p-7 lg:order-2">
+              <img src="/images/products/tom-brown.webp" alt="Depel’s Food Enterprise TOM BROWN product packaging" className="max-h-[460px] w-full object-contain" />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* About preview */}
       <section id="about" className="bg-[var(--cream)] py-20 sm:py-24">
         <div className="container grid gap-10 lg:grid-cols-[.85fr_1.15fr] lg:items-center">
